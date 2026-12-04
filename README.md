@@ -36,4 +36,10 @@ I'm currently learning programming, exploring Linux, and building my skills in s
 
 ---
 
+### GitHub Statistics
+
+![Izzy's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Izzy-30&show_icons=true&theme=github_dark&title_color=58A6FF&icon_color=58A6FF&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Izzy-30&layout=compact&theme=github_dark&title_color=58A6FF&hide_border=true)
+
 *Learn. Build. Improve.*
