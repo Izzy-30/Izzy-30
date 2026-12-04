@@ -10,11 +10,14 @@ I'm currently learning programming, exploring Linux, and building my skills in s
 
 ### About Me
 
+I'm an Informatics Engineering student with an interest in programming, Linux, and open-source technology.
+
+Currently exploring software development and improving my skills through continuous learning.
+
 - 🎓 Informatics Engineering Student
 - 💻 Learning C++ and Python
-- 🐧 Exploring Linux and open-source
-- ⚙️ Interested in software development
-- 📚 Always learning something new
+- 🐧 Exploring Linux & Open Source
+- ⚙️ Interested in Software Development
 
 ### Technologies & Tools
 
