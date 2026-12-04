@@ -28,12 +28,6 @@ Currently exploring software development and improving my skills through continu
 - 🐧 Exploring Linux & Open Source
 - ⚙️ Interested in Software Development
 
-### Technologies & Tools
-
-- **Languages:** C++, Python
-- **Operating Systems:** Linux, Windows
-- **Tools:** Git, GitHub, VS Code
-
 ### Tech Stack
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
