@@ -1,5 +1,14 @@
-# ~~ PROFILE ~~
+<h1 align="center">~~ PROFILE ~~</h1>
 
+<p align="center">
+  <b>INFORMATICS ENGINEERING STUDENT</b>
+</p>
+
+<p align="center">
+  Learning. Building. Improving.
+</p>
+
+---
 ### Hi, I'm Izzy! 👋
 
 **Informatics Engineering Student**
