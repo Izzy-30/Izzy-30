@@ -36,10 +36,10 @@ Currently exploring software development and improving my skills through continu
 
 ### Currently Learning
 
-- C++ Programming
-- Python Programming
-- Linux System Administration
-- Git & GitHub
+- Programming Fundamentals
+- Linux & System Administration
+- Software Development
+- Version Control with Git
 
 ---
 
