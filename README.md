@@ -1,16 +1,34 @@
-## Hi there 👋
+# ~~ PROFILE ~~
 
-<!--
-**Izzy-30/Izzy-30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Izzy! 👋
 
-Here are some ideas to get you started:
+**Informatics Engineering Student**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently learning programming, exploring Linux, and building my skills in software development.
+
+---
+
+### About Me
+
+- 🎓 Informatics Engineering Student
+- 💻 Learning C++ and Python
+- 🐧 Exploring Linux and open-source
+- ⚙️ Interested in software development
+- 📚 Always learning something new
+
+### Technologies & Tools
+
+- **Languages:** C++, Python
+- **Operating Systems:** Linux, Windows
+- **Tools:** Git, GitHub, VS Code
+
+### Currently Learning
+
+- C++ Programming
+- Python Programming
+- Linux System Administration
+- Git & GitHub
+
+---
+
+*Learn. Build. Improve.*
