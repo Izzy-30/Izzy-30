@@ -1,4 +1,4 @@
-<h1 align="center">~~ PROFILE ~~</h1>
+<h1 align="center">PROFILE</h1>
 
 <p align="center">
   <b>INFORMATICS ENGINEERING STUDENT</b>
